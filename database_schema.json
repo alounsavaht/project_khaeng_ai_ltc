@@ -1,0 +1,7612 @@
+{
+  "last_updated": "2025-12-15T12:16:59.423391",
+  "total_tables": 56,
+  "tables": {
+    "ltcdatabase.Epc_data_usage": {
+      "database": "ltcdatabase",
+      "table_name": "Epc_data_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "servedIMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "voldnLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volupLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "data_volume",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "duration",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type_datasource",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1354865936,
+      "comment": null
+    },
+    "ltcdatabase.Epc_data_usage1": {
+      "database": "ltcdatabase",
+      "table_name": "Epc_data_usage1",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "servedIMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "voldnLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volupLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "data_volume",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "duration",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type_datasource",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 287200000,
+      "comment": null
+    },
+    "ltcdatabase.Epc_data_usage2": {
+      "database": "ltcdatabase",
+      "table_name": "Epc_data_usage2",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "servedIMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "voldnLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volupLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "data_volume",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "duration",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type_datasource",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 0,
+      "comment": null
+    },
+    "ltcdatabase.basetab_data": {
+      "database": "ltcdatabase",
+      "table_name": "basetab_data",
+      "columns": [
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "status",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "firstactive",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "end_balance",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "lifetimes",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "active_day",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "touristsim",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 463550000,
+      "comment": null
+    },
+    "ltcdatabase.callcenter_data": {
+      "database": "ltcdatabase",
+      "table_name": "callcenter_data",
+      "columns": [
+        {
+          "name": "classification_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "status",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "solution",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "to_owner_group_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "service_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ticket_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "created_by_owner_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "created_by_owner",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "classification_group_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "classification_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "down_time",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "level",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "contact",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "first_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "last_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "root_cause",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "description",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "to_owner_group",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "to_dep_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "dep_id_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "new_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "new_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "to_owner_group_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "queue_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "queue_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "inprogress_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "inprogress_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pending_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pending_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "resolved_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "resolved_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "closed_created",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "closed_created_by",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 243130,
+      "comment": null
+    },
+    "ltcdatabase.cbs_adjust_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_adjust_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CURRENT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PRI_IDENTITY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ADJUST_AMT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FU_MEASURE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPER_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCESS_METHOD",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LoginSystemCode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHANNEL_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUST_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUB_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_BALANCE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ADJUST_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ENTRY_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BrandID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PayType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "StartTimeOfBillCycle",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "adjust_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 75044458,
+      "comment": null
+    },
+    "ltcdatabase.cbs_clr_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_clr_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PRI_IDENTITY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE_1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STD_EVT_TYPE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EVT_SOURCE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OWNER_CUST_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BILL_CYCLE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CP_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PrimaryOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "clr_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 355288,
+      "comment": null
+    },
+    "ltcdatabase.cbs_cm_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_cm_data",
+      "columns": [
+        {
+          "name": "cm_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE_1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID_1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPER_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingPartyNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OperationID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OperationType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SESSION_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STD_EVT_TYPE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OWNER_CUST_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEFAULT_ACCT_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BILL_CYCLE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 39404111,
+      "comment": null
+    },
+    "ltcdatabase.cbs_com_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_com_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPER_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingPartyNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCOUNT_KEY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "AccumulationChange",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "AcctBalChgList",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "USAGE_SERVICE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SESSION_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "com_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 132171,
+      "comment": null
+    },
+    "ltcdatabase.cbs_first_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_first_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OWNER_CUST_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BILL_CYCLE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CP_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RESULT_CODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PrimaryOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BillCycleID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EVT_SOURCE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STD_EVT_TYPE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "first_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 419215,
+      "comment": null
+    },
+    "ltcdatabase.cbs_mon_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_mon_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CURRENT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CURRENT_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BONUS_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "USAGE_MEASURE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ProductID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "InnerCycleBeginTime",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "InnerCycleEndTime",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CycleBeginTime",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CP_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EVT_SOURCE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID_11",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUBSCRIBER_KEY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCOUNT_KEY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "mon_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1641896,
+      "comment": null
+    },
+    "ltcdatabase.cbs_refill": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_refill",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RechargeCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHANNEL_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCESS_METHOD",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "refill_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "card_type",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "channel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "record",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "amounts",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 8955215,
+      "comment": null
+    },
+    "ltcdatabase.cbs_sms_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_sms_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingPartyNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledPartyNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE_1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACTUAL_USAGE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RATE_USAGE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ServiceType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ServiceFlow",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RoamState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RefundIndicator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DialedNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SMSID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "HomeZoneID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sms_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 4874151,
+      "comment": null
+    },
+    "ltcdatabase.cbs_transfer_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_transfer_data",
+      "columns": [
+        {
+          "name": "transfer_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPER_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PAY_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TRANSFER_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TRANSFER_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TRANSFER_AMT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "HANDLING_CHARGE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHANNEL_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCESS_METHOD",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ERROR_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCOUNT_KEY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID_1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 613609,
+      "comment": null
+    },
+    "ltcdatabase.cbs_voice_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_voice_data",
+      "columns": [
+        {
+          "name": "CUST_LOCAL_START_DATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "voice_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RECIPIENT_NUMBER",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE_1",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TOTAL_TAX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACTUAL_USAGE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RATE_USAGE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ServiceType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ServiceFlow",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RoamState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_PREPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_ADVANCE_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEBIT_FROM_CREDIT_POSTPAID",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_TIMES",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FREE_UNIT_AMOUNT_OF_FLUX",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingRoamAreaNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledRoamAreaNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BearerCapability",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingRoamNetworkCode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledRoamNetworkCode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingNetworkType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingPartyIMSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DialedNumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CDR_BATCH_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SRC_CDR_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EVT_SOURCE_CATEGORY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OBJ_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SESSION_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 154591392,
+      "comment": null
+    },
+    "ltcdatabase.cbs_voice_usage": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_voice_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "imei",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "second",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "balance",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 21419926,
+      "comment": null
+    },
+    "ltcdatabase.cbs_vou_data": {
+      "database": "ltcdatabase",
+      "table_name": "cbs_vou_data",
+      "columns": [
+        {
+          "name": "vou_transaction",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "THIRD_PARTY_NUMBER",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OFFERING_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BALANCE_TYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ORIGINAL_AMT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_BALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHG_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARD_AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RECHARGE_AMT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARD_SEQUENCE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARD_BATCH_NO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARD_VALIDITY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RechargeCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCESS_METHOD",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TradeType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PRE_APPLY_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PRE_EXPIRE_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CUR_EXPIRE_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHANNEL_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RECHARGE_LOG_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCT_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUB_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RECHARGE_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ENTRY_DATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 32163080,
+      "comment": null
+    },
+    "ltcdatabase.cgi_data": {
+      "database": "ltcdatabase",
+      "table_name": "cgi_data",
+      "columns": [
+        {
+          "name": "period",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "vender",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "celltype",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "all_network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pname",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "dname",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "zone",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cgi_voice",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cgi_data",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "long_bycell",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "latt_cell",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "long_bysite",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "lat_bysite",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 877141,
+      "comment": null
+    },
+    "ltcdatabase.ch_mmoney_data": {
+      "database": "ltcdatabase",
+      "table_name": "ch_mmoney_data",
+      "columns": [
+        {
+          "name": "TransactionID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PhoneType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Package_Code",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ResultMsg",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ResultDesc",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CreateUser",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cashin",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Telephone",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Amount",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 2613677,
+      "comment": null
+    },
+    "ltcdatabase.ch_refill_data": {
+      "database": "ltcdatabase",
+      "table_name": "ch_refill_data",
+      "columns": [
+        {
+          "name": "id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdnrequest",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pincode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "networktype",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "resultcode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "resultdesc",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "resultmessage",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "isbarcode",
+          "type": "UInt8",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "osversion",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "devicemodel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "devicekey",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "currentbalance",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "networktyperequest",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "oldbalance",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdnsource",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "amount",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "recodedate",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 3720157,
+      "comment": null
+    },
+    "ltcdatabase.ch_topup_data": {
+      "database": "ltcdatabase",
+      "table_name": "ch_topup_data",
+      "columns": [
+        {
+          "name": "id",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "seq_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "chanel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "srv_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "user_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "remote_ip",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "amount",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "request_date",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 15097852,
+      "comment": null
+    },
+    "ltcdatabase.data_usage": {
+      "database": "ltcdatabase",
+      "table_name": "data_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VolDnLk",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VolUpLk",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DATAVOLUMN",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DURATION",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 122826077,
+      "comment": null
+    },
+    "ltcdatabase.game_data": {
+      "database": "ltcdatabase",
+      "table_name": "game_data",
+      "columns": [
+        {
+          "name": "RESULTCODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEDUCTDATE",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPERATOR",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEDUCTTRANSACTIONID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RESULTDESC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TRANSACTIONID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "USERNAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "AMOUNT",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "GAMENAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARDTYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OCSCODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OCSDESC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "NEWBALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OLDBALANCE",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SMSSTATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EMAIL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IP",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "REQUESTTYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OTP",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OTPSTATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "REFCODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SERVICETYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "USSDCODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "dname",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1503868,
+      "comment": null
+    },
+    "ltcdatabase.gtz": {
+      "database": "ltcdatabase",
+      "table_name": "gtz",
+      "columns": [
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 0,
+      "comment": null
+    },
+    "ltcdatabase.hlr_data": {
+      "database": "ltcdatabase",
+      "table_name": "hlr_data",
+      "columns": [
+        {
+          "name": "IMSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DEFCALL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CURRENTNAM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CAT",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TBS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ODBOC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VLRLIST",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SGSNLIST",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SMDP",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CB",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CW",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CF",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TCSISTATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OCSISTATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CONTROL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "WPA",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "GS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CLIPOC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OCSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TCSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UCSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUBRES",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MCSISTATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UPLCSLCK",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UPLPSLCK",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VOLTE_TAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "HLR_INDEX",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PS_MSISDNLESS_SUPPORTED",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CS_MSISDNLESS_SUPPORTED",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CSRATTYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PSRATTYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ICI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "STE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VMCC_FLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DND",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EUTRANNBIOTNOTALLOWED",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "NGRANNOTALLOWED",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LONG_FTN_SUPPORTED",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FNR_FLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUB_CREATE_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PDPCONTEXT",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UPL_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PURGE_TIME_ATMSC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPTGPRS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHARGE_GLOBAL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EPS_PROFILE_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "APNOI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TGPPAMBRMAXUL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TGPPAMBRMAXDL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LTEAUTOPROV",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MPS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RELAY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VOWIFI_TAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EPSODBPOS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LTE_M2M_FLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "AMBRNRUL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "AMBRNRDL",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RAUTAUTIMER",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "NSA5G",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VLR",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SGSN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "GPRSUPL_TIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "VOLTESTATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UNRI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UNRR",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "URRP_MME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "URRP_SGSN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUB_DYN_EPS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMEHOST",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMEREALM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EPS_IMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EPS_IMEISV",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMEFEATURELIST",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SGSNFEATURELIST",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMEULRFLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SGSNULRFLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMETIMESTAMP",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "S4SGSNTIMESTAMP",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PURGEDONMME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PURGEDONSGSN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MMEFEATURELIST2",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SGSNFEATURELIST2",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EPSDYNFLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SUBTYPE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DECORE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PURGE_TIME_ATSGSN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MTRF",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IMEISV",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "APNDYN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LOCK",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ODBIC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "created_at",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 821894970,
+      "comment": null
+    },
+    "ltcdatabase.ir_outbound_data": {
+      "database": "ltcdatabase",
+      "table_name": "ir_outbound_data",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IMSI",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "bdate",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "vbdatetime",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "tdate",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "COUNTRY",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DURATION",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHARGED_VOLUME_MB",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 2560828,
+      "comment": null
+    },
+    "ltcdatabase.kyc_data": {
+      "database": "ltcdatabase",
+      "table_name": "kyc_data",
+      "columns": [
+        {
+          "name": "name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "surname",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "gender",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "birthday",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "idcard",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "idfmly",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "passport",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "simtype",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "address",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "status_norm",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "created_date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Age",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "source",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 241000263,
+      "comment": null
+    },
+    "ltcdatabase.most_used_product_per_customer": {
+      "database": "ltcdatabase",
+      "table_name": "most_used_product_per_customer",
+      "columns": [
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_offer",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "price",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Chanel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Vol_MB",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CellType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DNAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "packagenames",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 2256910,
+      "comment": null
+    },
+    "ltcdatabase.pos_dealer_data": {
+      "database": "ltcdatabase",
+      "table_name": "pos_dealer_data",
+      "columns": [
+        {
+          "name": "Period",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov2",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DealerCode",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FaceValue",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosDate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Batch",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Serial",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "file_date",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 39438814,
+      "comment": null
+    },
+    "ltcdatabase.pos_express_data": {
+      "database": "ltcdatabase",
+      "table_name": "pos_express_data",
+      "columns": [
+        {
+          "name": "Period",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov2",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FaceValue",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosDate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Batch",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Serial",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "file_date",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 695336,
+      "comment": null
+    },
+    "ltcdatabase.pos_retail_data": {
+      "database": "ltcdatabase",
+      "table_name": "pos_retail_data",
+      "columns": [
+        {
+          "name": "Period",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov1",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Prov2",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FaceValue",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosDate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Batch",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Serial",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PosState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "file_date",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 907243,
+      "comment": null
+    },
+    "ltcdatabase.rfm_custommer_buy_package_results": {
+      "database": "ltcdatabase",
+      "table_name": "rfm_custommer_buy_package_results",
+      "columns": [
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network_label",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "recency_days",
+          "type": "UInt32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "frequency",
+          "type": "UInt64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "monetary",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "r_score",
+          "type": "UInt8",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "f_score",
+          "type": "UInt8",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "m_score",
+          "type": "UInt8",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RFM_score",
+          "type": "UInt8",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "rfm_segment",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "segment_label",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Risk_Level",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operation_day",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 4510535,
+      "comment": null
+    },
+    "ltcdatabase.smart_reward_data": {
+      "database": "ltcdatabase",
+      "table_name": "smart_reward_data",
+      "columns": [
+        {
+          "name": "timestamp",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "main_point",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "bonus_point",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_point",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "wallet_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 233603970,
+      "comment": null
+    },
+    "ltcdatabase.super_novar_data": {
+      "database": "ltcdatabase",
+      "table_name": "super_novar_data",
+      "columns": [
+        {
+          "name": "cdr_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "time",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "code",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cluster",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "unknow",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "code1",
+          "type": "UInt32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_offer",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "price",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Chanel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Vol_MB",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CellType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DNAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "packagenames",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 60422177,
+      "comment": null
+    },
+    "ltcdatabase.supernova_usage_data": {
+      "database": "ltcdatabase",
+      "table_name": "supernova_usage_data",
+      "columns": [
+        {
+          "name": "packagename",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "transaction_date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "start",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "stop",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "productno",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volume",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1235020322,
+      "comment": null
+    },
+    "ltcdatabase.uvc_data": {
+      "database": "ltcdatabase",
+      "table_name": "uvc_data",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "HOTCARDFLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "FACEVALUE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "BATCHNO",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "SEQUENCE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARDSTARTDATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CARDSTOPDATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "USESTATE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OPERATIONTIME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1808637578,
+      "comment": null
+    },
+    "ltcdatabase.vlr_data": {
+      "database": "ltcdatabase",
+      "table_name": "vlr_data",
+      "columns": [
+        {
+          "name": "IMSI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "LatestAccessingTime",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "UserStatus",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CGI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "period",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PLMN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MCC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MNC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "lac",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "source",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 261068446,
+      "comment": null
+    },
+    "ltcdatabase.voice_usage": {
+      "database": "ltcdatabase",
+      "table_name": "voice_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "second",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "balance",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 63366483,
+      "comment": null
+    },
+    "datamart.Epc_data_usage": {
+      "database": "datamart",
+      "table_name": "Epc_data_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "servedIMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "voldnLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volupLk",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "data_volume",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "duration",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type_datasource",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 15989539152,
+      "comment": null
+    },
+    "datamart.Landing_At_Risk": {
+      "database": "datamart",
+      "table_name": "Landing_At_Risk",
+      "columns": [
+        {
+          "name": "msidn",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Recency",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Frequency",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Monetary",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Segment",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "PakageName",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        }
+      ],
+      "total_rows": 102760,
+      "comment": null
+    },
+    "datamart.Landing_Inactive": {
+      "database": "datamart",
+      "table_name": "Landing_Inactive",
+      "columns": [
+        {
+          "name": "msidn",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Recency",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Frequency",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Monetary",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Segment",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "PakageName",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        }
+      ],
+      "total_rows": 146649,
+      "comment": null
+    },
+    "datamart.LogSMS_At_Risk": {
+      "database": "datamart",
+      "table_name": "LogSMS_At_Risk",
+      "columns": [
+        {
+          "name": "subcriber",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "GroupName",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Datetime",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Status",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        }
+      ],
+      "total_rows": 249904,
+      "comment": null
+    },
+    "datamart.LogSMS_Inactive": {
+      "database": "datamart",
+      "table_name": "LogSMS_Inactive",
+      "columns": [
+        {
+          "name": "subcriber",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "GroupName",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Datetime",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Status",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        }
+      ],
+      "total_rows": 233429,
+      "comment": null
+    },
+    "datamart.cbs_adjust": {
+      "database": "datamart",
+      "table_name": "cbs_adjust",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "time",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "package_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "package",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Package_Code",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pk_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_offer",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "servedIMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 9452135,
+      "comment": null
+    },
+    "datamart.cbs_com_datamark": {
+      "database": "datamart",
+      "table_name": "cbs_com_datamark",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "time",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TAC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Brand_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Marketing_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operating_System",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "monthlyfree",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "download",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sub",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_records",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 34083,
+      "comment": null
+    },
+    "datamart.cbs_mon_datamark": {
+      "database": "datamart",
+      "table_name": "cbs_mon_datamark",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "time",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MSISDN",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Brand_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "modelname",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operating_System",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PAYMENT_MODE",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PRIMARY_FLAG",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OFFERING_STATUS",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "OFFERING_NAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_chg_amount",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_records",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "adate_partition",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 217835,
+      "comment": null
+    },
+    "datamart.cbs_refill": {
+      "database": "datamart",
+      "table_name": "cbs_refill",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "IMEI",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RechargeCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CHANNEL_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "EXT_TRANS_ID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ACCESS_METHOD",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "refill_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "card_type",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "channel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "record",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "amounts",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 61517899,
+      "comment": null
+    },
+    "datamart.cbs_sms_nrm_data": {
+      "database": "datamart",
+      "table_name": "cbs_sms_nrm_data",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operater",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "record",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sms_amount",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RoamState",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "RefundIndicator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "imei",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "model_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "device_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sim_slot",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "main_cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 1425657,
+      "comment": null
+    },
+    "datamart.cbs_transfer_nrm_data": {
+      "database": "datamart",
+      "table_name": "cbs_transfer_nrm_data",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hour",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operater",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "transfer_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "record",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "transfer_amount",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "handling_charge",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "ext_trans_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "imei",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "model_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "device_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sim_slot",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "main_cellid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 120449,
+      "comment": null
+    },
+    "datamart.cbs_voice_usage": {
+      "database": "datamart",
+      "table_name": "cbs_voice_usage",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "phone_number",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Originationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Destinationnumber",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "imei",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "marketing_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "brand_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operating_system",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "second",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "balance",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "site_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "MainOfferingID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CallingCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CalledCellID",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 355852795,
+      "comment": null
+    },
+    "datamart.compare_purchases_sms_2025": {
+      "database": "datamart",
+      "table_name": "compare_purchases_sms_2025",
+      "columns": [
+        {
+          "name": "subscriber_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "GroupName",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Datetime",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "package_name",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Chanel",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "cellid",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "transaction_count",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_price",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        }
+      ],
+      "total_rows": 596431,
+      "comment": null
+    },
+    "datamart.daily_total_log": {
+      "database": "datamart",
+      "table_name": "daily_total_log",
+      "columns": [
+        {
+          "name": "adate",
+          "type": "Date",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "logname",
+          "type": "LowCardinality(String)",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_rows",
+          "type": "UInt64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "import_datetime",
+          "type": "DateTime",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 794,
+      "comment": null
+    },
+    "datamart.purchases_package202511": {
+      "database": "datamart",
+      "table_name": "purchases_package202511",
+      "columns": [
+        {
+          "name": "Adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subscriber_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "package_name",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Total_revenue",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "count_purchases",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 12485934,
+      "comment": null
+    },
+    "datamart.purchases_package202512": {
+      "database": "datamart",
+      "table_name": "purchases_package202512",
+      "columns": [
+        {
+          "name": "Adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subscriber_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "package_name",
+          "type": "Nullable(String)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "Total_revenue",
+          "type": "Nullable(Float64)",
+          "nullable": true,
+          "comment": null
+        },
+        {
+          "name": "count_purchases",
+          "type": "Int32",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 5990395,
+      "comment": null
+    },
+    "datamart.spnv_package_datamark": {
+      "database": "datamart",
+      "table_name": "spnv_package_datamark",
+      "columns": [
+        {
+          "name": "hour",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Adate",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "packagenames",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "product_offer",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Chanel",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "network",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "district",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "TAC",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Brand_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Marketing_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operating_System",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_transactions",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "sub",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_volume_mb",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_revenue",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "count_packages",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 45800988,
+      "comment": null
+    },
+    "datamart.spnv_usage_datamark": {
+      "database": "datamart",
+      "table_name": "spnv_usage_datamark",
+      "columns": [
+        {
+          "name": "packagename",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "msisdn",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "volume",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "date",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "subcosid",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "products",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "price",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Brand_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Marketing_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Operating_System",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Province",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "DNAME",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Village",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cov_site",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Site_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "Cell_Name",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "CellType",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "cell_id",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "PM",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "project",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "operator",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_volume",
+          "type": "Float64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "total_transactions",
+          "type": "Int64",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "pricing_type",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        },
+        {
+          "name": "hours",
+          "type": "String",
+          "nullable": false,
+          "comment": null
+        }
+      ],
+      "total_rows": 790985347,
+      "comment": null
+    }
+  }
+}
